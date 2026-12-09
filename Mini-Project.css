@@ -1,0 +1,54 @@
+body{
+    background-color: lightblue;
+    font-family: Arial;
+    margin: 20px;
+}
+h1{
+    color: darkblue;
+    text-align: center;
+}
+h2{
+    color: darkgreen;
+    text-align: center;
+}
+.menu{
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+}
+.menu a{
+    color: darkblue;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.box{
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+img{
+    width: 300px;
+    border-radius: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+table{
+    background-color: white;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+th{
+    background-color: darkblue;
+    color: white;
+}
+button{
+    background-color: orange;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+}
